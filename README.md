@@ -1,5 +1,7 @@
 # Household Electricity Load Forecasting
 
+[English README](README.en.md)
+
 ## Project Overview
 
 This project evaluates day-ahead electricity load forecasting for one household using UCI data from 2009. Histogram gradient boosting combines calendar and historical-load features and is compared with daily and weekly persistence. The extension evaluates April, July and October with expanding training windows while retaining the original November-December test.
